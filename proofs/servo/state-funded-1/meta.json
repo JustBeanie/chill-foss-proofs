@@ -1,0 +1,16 @@
+{
+  "project": "Servo",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/servo",
+  "fetched_from": "https://www.sovereign.tech/tech/servo",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:55",
+  "sha256": "3604695b6d41601ee653260cfa77be95fa88096b69ad188c8802468ca7b074b8",
+  "bytes": 97765,
+  "wayback": "https://web.archive.org/web/20261128035506/https://www.sovereign.tech/tech/servo",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 545,400, 2025–2026"
+}

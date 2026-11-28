@@ -1,0 +1,16 @@
+{
+  "project": "Lemmy",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Lemmy-PrivateCommunities/",
+  "fetched_from": "https://nlnet.nl/project/Lemmy-PrivateCommunities/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:23",
+  "sha256": "bcaa31cbc611881c1fe7010a18d1e77a578290b78e524acdfca8770d0d476dcc",
+  "bytes": 16061,
+  "wayback": "https://web.archive.org/web/20261128052417/https://nlnet.nl/project/Lemmy-PrivateCommunities/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Lemmy private communities', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-06"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "PeerTube",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Peertube-Transcode/",
+  "fetched_from": "https://nlnet.nl/project/Peertube-Transcode/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:46",
+  "sha256": "b7996e8fa043f42dd17730dded91d87c54230b9402bd24d204931e1e2a1d83cf",
+  "bytes": 17204,
+  "wayback": "https://web.archive.org/web/20261128044640/https://nlnet.nl/project/Peertube-Transcode/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'PeerTube - Remote Transcoding', NGI0 Entrust Fund (EU NGI program), 2022-10 to 2024-01"
+}

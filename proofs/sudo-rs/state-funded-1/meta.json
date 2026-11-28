@@ -1,0 +1,16 @@
+{
+  "project": "sudo-rs",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/sudo-rs/",
+  "fetched_from": "https://nlnet.nl/project/sudo-rs/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:18",
+  "sha256": "86dd1a0b7e7f2fc3c4c685cd1442617c983f426eb88a45d8a593478508ca8ca9",
+  "bytes": 15607,
+  "wayback": "https://web.archive.org/web/20261128051911/https://nlnet.nl/project/sudo-rs/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Maintenance and portability of sudo-rs', NGI0 Core Fund (EU NGI program), 2024-06 to 2026-06"
+}

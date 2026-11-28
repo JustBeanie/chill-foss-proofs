@@ -1,0 +1,16 @@
+{
+  "project": "Pixelfed",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Pixelfed-Groups/",
+  "fetched_from": "https://nlnet.nl/project/Pixelfed-Groups/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:11",
+  "sha256": "36dfd7c37f7fdcd340d752cf42ccd4f6ffc1098a0eeabe8564897c2368df3397",
+  "bytes": 16586,
+  "wayback": "https://web.archive.org/web/20260713005036/https://nlnet.nl/project/Pixelfed-Groups/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Entrust grant for Pixelfed"
+}

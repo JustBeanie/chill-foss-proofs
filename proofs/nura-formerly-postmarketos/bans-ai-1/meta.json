@@ -1,0 +1,16 @@
+{
+  "project": "Nura (formerly postmarketOS)",
+  "tag": "bans-ai",
+  "url": "https://docs.nura.eco/policies-and-processes/development/ai-policy.html",
+  "fetched_from": "https://docs.nura.eco/policies-and-processes/development/ai-policy.html",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:09",
+  "sha256": "916b7eb338d0abc95f91e0dbc5d13abc399153fdb912c132d531f812bb61682e",
+  "bytes": 33339,
+  "wayback": "https://web.archive.org/web/20261128035701/https://docs.nura.eco/policies-and-processes/development/ai-policy.html",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "AI policy: generative AI tools forbidden; AI-created contributions not accepted"
+}

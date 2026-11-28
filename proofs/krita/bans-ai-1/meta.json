@@ -1,0 +1,16 @@
+{
+  "project": "Krita",
+  "tag": "bans-ai",
+  "url": "https://invent.kde.org/graphics/krita/-/blob/master/README.md#ai-moratorium",
+  "fetched_from": "https://invent.kde.org/graphics/krita/-/raw/master/README.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:55",
+  "sha256": "e979bfec6ac7f27ca32c023e7f9908c84248190e957bd4aea72272091857cc94",
+  "bytes": 5070,
+  "wayback": "https://web.archive.org/web/20261128045519/https://invent.kde.org/graphics/krita/-/blob/master/README.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "The repository still says AI-assisted development is on hold pending a community decision. It names October 2026 as the target"
+}

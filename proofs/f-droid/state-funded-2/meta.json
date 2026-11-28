@@ -1,0 +1,16 @@
+{
+  "project": "F-Droid",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/F-Droid-App",
+  "fetched_from": "https://nlnet.nl/project/F-Droid-App",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:06",
+  "sha256": "2608aa65b1a2376cd04455d992c4ec5a4ae5fb3f8dbf07c791743223194aa81b",
+  "bytes": 16443,
+  "wayback": "https://web.archive.org/web/20261128040633/https://nlnet.nl/project/F-Droid-App/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant from the EU Next Generation Internet program, 2025-2026"
+}

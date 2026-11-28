@@ -1,0 +1,16 @@
+{
+  "project": "Rust",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/rust-foundation",
+  "fetched_from": "https://www.sovereign.tech/tech/rust-foundation",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:03",
+  "sha256": "533d717abab2feafd61c8bce410d8311d5fd4ac98ce0bc850199ff7c70171543",
+  "bytes": 97583,
+  "wayback": "https://web.archive.org/web/20261128040432/https://www.sovereign.tech/tech/rust-foundation",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment in the Rust Foundation, EUR 826,957, 2025-2027"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "ntpd-rs",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/ntpd-rs/",
+  "fetched_from": "https://nlnet.nl/project/ntpd-rs/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:12",
+  "sha256": "2d21313d30d07ce6eb58e5f72099fbdb38142a3f55a0fdb79a8fc08df7064d7c",
+  "bytes": 16244,
+  "wayback": "https://web.archive.org/web/20261128051332/https://nlnet.nl/project/ntpd-rs/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Strengthening NTP and NTS in ntpd-rs', NGI0 Entrust Fund (EU NGI program), 2023-04 to 2026-01"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "Pop!_OS and COSMIC",
+  "tag": "bans-ai",
+  "url": "https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md",
+  "fetched_from": "https://raw.githubusercontent.com/pop-os/cosmic-epoch/master/.github/PULL_REQUEST_TEMPLATE.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:57",
+  "sha256": "40bbdd4c02b33cf33ee504a88b4cdc2a6191ef3d4ddef54a0fce8fc743c5c25d",
+  "bytes": 813,
+  "wayback": "https://web.archive.org/web/20261117024801/https://github.com/pop-os/cosmic-epoch/blob/master/.github/PULL_REQUEST_TEMPLATE.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "PR template requires confirming no LLM-generated content in code, comments, or descriptions"
+}

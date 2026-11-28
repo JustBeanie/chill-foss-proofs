@@ -1,0 +1,16 @@
+{
+  "project": "NodeBB",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/NodeBB-groups/",
+  "fetched_from": "https://nlnet.nl/project/NodeBB-groups/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:43",
+  "sha256": "4ad0342f3a3da16102971b98f407cd1468327cc72c2119b4f78cb77e3d4d5936",
+  "bytes": 16319,
+  "wayback": "https://web.archive.org/web/20261128044304/https://nlnet.nl/project/NodeBB-groups/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'NodeBB Groups', NGI0 Commons Fund (EU NGI program), from 2026-06"
+}

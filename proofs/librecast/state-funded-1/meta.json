@@ -1,0 +1,16 @@
+{
+  "project": "Librecast",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/LibrecastLive/",
+  "fetched_from": "https://nlnet.nl/project/LibrecastLive/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:57",
+  "sha256": "95b4ec95b8925f722020a6ceec829eff0d04029117d446f60c1e3561e0567ffe",
+  "bytes": 19970,
+  "wayback": "https://web.archive.org/web/20261128045737/https://nlnet.nl/project/LibrecastLive/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Librecast Live', NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
+}

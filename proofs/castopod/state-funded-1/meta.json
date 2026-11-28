@@ -1,0 +1,16 @@
+{
+  "project": "Castopod",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Castopod/",
+  "fetched_from": "https://nlnet.nl/project/Castopod/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:19",
+  "sha256": "71469d5a42fbd9d10d40b3b1762dc42ffdb07cf70d131c58461a41b113857d95",
+  "bytes": 18657,
+  "wayback": "https://web.archive.org/web/20261128072008/https://nlnet.nl/project/Castopod/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Discovery grant for Castopod"
+}

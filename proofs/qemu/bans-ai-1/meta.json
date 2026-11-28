@@ -1,0 +1,16 @@
+{
+  "project": "QEMU",
+  "tag": "bans-ai",
+  "url": "https://www.qemu.org/docs/master/devel/code-provenance.html",
+  "fetched_from": "https://www.qemu.org/docs/master/devel/code-provenance.html",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:53",
+  "sha256": "d4e566d897c508e6bddef5382f38b3155f5b94389d9b43e65887ca9df4eab03c",
+  "bytes": 35502,
+  "wayback": "https://web.archive.org/web/20261128031727/https://www.qemu.org/docs/master/devel/code-provenance.html",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Code provenance: declines contributions believed to include AI-generated content"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "Bonfire",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Bonfire-FederatedGroups/",
+  "fetched_from": "https://nlnet.nl/project/Bonfire-FederatedGroups/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:15",
+  "sha256": "41d611bbd00f17e8dd8cf8bd4b771defacca82f60cc5d53a756a1c32d1716fb4",
+  "bytes": 17069,
+  "wayback": "https://web.archive.org/web/20261128071558/https://nlnet.nl/project/Bonfire-FederatedGroups/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Entrust grant for federated groups, 2022-10 to 2025-02"
+}

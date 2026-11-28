@@ -1,0 +1,16 @@
+{
+  "project": "GoToSocial",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/GoToSocial-scale",
+  "fetched_from": "https://nlnet.nl/project/GoToSocial-scale",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:08",
+  "sha256": "a504f77c2fa56384e516a2ac8456b60e9448635e4df2e514302b6505b7bb7aa2",
+  "bytes": 17169,
+  "wayback": "https://web.archive.org/web/20261128040930/https://nlnet.nl/project/GoToSocial-scale/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Second NGI0 Entrust grant, 2023-10 to 2026-01; README states a further EUR 50,000"
+}

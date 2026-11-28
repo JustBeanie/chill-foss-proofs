@@ -1,0 +1,16 @@
+{
+  "project": "CPython",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/python-software-foundation",
+  "fetched_from": "https://www.sovereign.tech/tech/python-software-foundation",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:52",
+  "sha256": "eed3991f2311f1455f43c4b52e388a11d91da8451de838f80e5ac680b5544a30",
+  "bytes": 97689,
+  "wayback": "https://web.archive.org/web/20261128035231/https://www.sovereign.tech/tech/python-software-foundation",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency grant to the PSF for securing CPython and PyPI, EUR 86,000, 2025-2026"
+}

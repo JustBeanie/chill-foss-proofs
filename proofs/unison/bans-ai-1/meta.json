@@ -1,0 +1,16 @@
+{
+  "project": "Unison",
+  "tag": "bans-ai",
+  "url": "https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md",
+  "fetched_from": "https://raw.githubusercontent.com/bcpierce00/unison/master/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:03",
+  "sha256": "93526083e0defb0c3cd1af6aa80cffd47ba5e76ab95b82cc7bd566ed88625776",
+  "bytes": 5697,
+  "wayback": "https://web.archive.org/web/20261128050359/https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Contributing: LLM-generated code is not acceptable for submission (treated as a derived work of training data); LLM text not allowed anywhere in the project"
+}

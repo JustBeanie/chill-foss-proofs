@@ -1,0 +1,16 @@
+{
+  "project": "FreeBSD",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/freebsd",
+  "fetched_from": "https://www.sovereign.tech/tech/freebsd",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:24",
+  "sha256": "494c2b1d9f7f04aef3e73e1a863f1b63aaf9f3394dc0a2ae5b25f9377bd06585",
+  "bytes": 97488,
+  "wayback": "https://web.archive.org/web/20261128042520/https://www.sovereign.tech/tech/freebsd",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 686,400 (past)"
+}

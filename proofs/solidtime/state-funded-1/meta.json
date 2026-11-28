@@ -1,0 +1,16 @@
+{
+  "project": "solidtime",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Solidtime/",
+  "fetched_from": "https://nlnet.nl/project/Solidtime/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:51",
+  "sha256": "fab3a1904bb2b955591973b8d93821e94ea702c7a421d75162b1d1f3e29d8b4b",
+  "bytes": 15237,
+  "wayback": "https://web.archive.org/web/20261128045126/https://nlnet.nl/project/Solidtime/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'solidtime', NGI0 Commons Fund (EU NGI program), from 2025-06"
+}

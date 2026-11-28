@@ -1,0 +1,16 @@
+{
+  "project": "Mastodon",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/mastodon",
+  "fetched_from": "https://www.sovereign.tech/tech/mastodon",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:36",
+  "sha256": "5a79fadfe08f81621b080ff53a8b569deee6dc488aafebd64c370f0ca486943f",
+  "bytes": 97844,
+  "wayback": "https://web.archive.org/web/20261128043726/https://www.sovereign.tech/tech/mastodon",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 614,454.15, 2026–2027"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "PeerTube",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/PeerTube-for-Institutions/",
+  "fetched_from": "https://nlnet.nl/project/PeerTube-for-Institutions/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:48",
+  "sha256": "ea5e0e5a8e3a6b815b8843560debac4db6072aa2c6ac2b68128f92a0654624af",
+  "bytes": 16950,
+  "wayback": "https://web.archive.org/web/20261128044856/https://nlnet.nl/project/PeerTube-for-Institutions/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'PeerTube for Institutions', NGI0 Commons Fund (EU NGI program), from 2025-04"
+}

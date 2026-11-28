@@ -1,0 +1,16 @@
+{
+  "project": "Miasma",
+  "tag": "bans-ai",
+  "url": "https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md",
+  "fetched_from": "https://raw.githubusercontent.com/austin-weeks/miasma/main/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:21",
+  "sha256": "4c2ce8d21ef4517690de077ef33e620350dc3596c5566f8119256231957ced3b",
+  "bytes": 2642,
+  "wayback": "https://web.archive.org/web/20261012231635/https://github.com/austin-weeks/miasma/blob/main/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Contributing: AI-generated contributions are not allowed"
+}

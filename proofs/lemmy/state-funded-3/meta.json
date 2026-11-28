@@ -1,0 +1,16 @@
+{
+  "project": "Lemmy",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Lemmy-Scale/",
+  "fetched_from": "https://nlnet.nl/project/Lemmy-Scale/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:24",
+  "sha256": "8b9212a9918f5f8659a5e8cc5ae6bf68d5a6bbc254474b215296abb786fff1db",
+  "bytes": 15857,
+  "wayback": "https://web.archive.org/web/20261128052500/https://nlnet.nl/project/Lemmy-Scale/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Lemmy Scale', NGI0 Core Fund (EU NGI program), from 2023-12"
+}

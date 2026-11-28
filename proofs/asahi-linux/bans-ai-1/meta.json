@@ -1,0 +1,16 @@
+{
+  "project": "Asahi Linux",
+  "tag": "bans-ai",
+  "url": "https://asahilinux.org/llm-policy/",
+  "fetched_from": "https://asahilinux.org/llm-policy/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:55",
+  "sha256": "0a35410a3dbe259844bef6b254ff9622a67c637c3aa7fa09532d15a76bf94ca2",
+  "bytes": 5338,
+  "wayback": "https://web.archive.org/web/20261116001127/https://asahilinux.org/llm-policy/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Generative AI policy: material contributions using generative AI are broadly forbidden"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "Flarum",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Flarum/",
+  "fetched_from": "https://nlnet.nl/project/Flarum/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:18",
+  "sha256": "329b1128184b9526e94b0697eda4458b0adeebf9f54faf28af7ef786950d1c4e",
+  "bytes": 15771,
+  "wayback": "https://web.archive.org/web/20261128071858/https://nlnet.nl/project/Flarum/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Entrust grant for Flarum"
+}

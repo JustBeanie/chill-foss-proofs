@@ -1,0 +1,17 @@
+{
+  "project": "Decidim",
+  "tag": "state-funded",
+  "url": "https://decidim.org/pdf/transparency-portal-en.pdf",
+  "fetched_from": "https://decidim.org/pdf/transparency-portal-en.pdf",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:23",
+  "sha256": "6efe3573d22839ff6f3d8a7c935a7d5024ce22e55f4ab77d9f9cfa409e997eb8",
+  "bytes": 2267320,
+  "wayback": "https://web.archive.org/web/20261128072049/https://decidim.org/pdf/transparency-portal-en.pdf",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "The association's transparency report lists public grants from Barcelona City Council and the Government of Catalonia",
+  "redacted": null,
+  "page_omitted": "Page screenshot did not show the cited content."
+}

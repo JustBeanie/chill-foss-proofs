@@ -1,0 +1,16 @@
+{
+  "project": "Funkwhale",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Funkwhale/",
+  "fetched_from": "https://nlnet.nl/project/Funkwhale/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:13",
+  "sha256": "883aeccc5c3932de20728352c993f2da92d254e23d56401bd7fe8f64fb7d801e",
+  "bytes": 19720,
+  "wayback": "https://web.archive.org/web/20261128071322/https://nlnet.nl/project/Funkwhale/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Discovery grant for Funkwhale, 2019-12 to 2022-10"
+}

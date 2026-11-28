@@ -1,0 +1,16 @@
+{
+  "project": "Pixelfed",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Pixelfed/",
+  "fetched_from": "https://nlnet.nl/project/Pixelfed/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:11",
+  "sha256": "e9c17dd45c762133db3bfb9d86ea2f6884f3df2763fe828bae551eb3bf8422f6",
+  "bytes": 19041,
+  "wayback": "https://web.archive.org/web/20261128071110/https://nlnet.nl/project/Pixelfed/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI0 Discovery grant for Pixelfed, 2019-10 to 2020-12"
+}

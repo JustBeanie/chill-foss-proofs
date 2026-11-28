@@ -1,0 +1,16 @@
+{
+  "project": "Misskey",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Misskey/",
+  "fetched_from": "https://nlnet.nl/project/Misskey/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:10",
+  "sha256": "5a65e04d2cdefd94eaa347228f35719643552c6ac78f33adbd96a434de8cfc67",
+  "bytes": 20671,
+  "wayback": "https://web.archive.org/web/20261128051114/https://nlnet.nl/project/Misskey/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Misskey', NGI0 Discovery Fund (EU NGI program), 2021-06 to 2022-10"
+}

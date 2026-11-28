@@ -1,0 +1,16 @@
+{
+  "project": "copyparty",
+  "tag": "bans-ai",
+  "url": "https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md",
+  "fetched_from": "https://raw.githubusercontent.com/9001/copyparty/hovudstraum/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:00",
+  "sha256": "2058a428799a8601122da165baa168420ec7db3718e509e7a6bd9329d76bf2e8",
+  "bytes": 4613,
+  "wayback": "https://web.archive.org/web/20261128050006/https://github.com/9001/copyparty/blob/hovudstraum/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "CONTRIBUTING.md: do not use AI / LLM when writing code"
+}

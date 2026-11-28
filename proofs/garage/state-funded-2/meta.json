@@ -1,0 +1,16 @@
+{
+  "project": "Garage",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Garage-AdminUI/",
+  "fetched_from": "https://nlnet.nl/project/Garage-AdminUI/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:29",
+  "sha256": "28a3708322c469745052988a65ed59eb54a1988fba80684b2ccad935c08166df",
+  "bytes": 16619,
+  "wayback": "https://web.archive.org/web/20261128042952/https://nlnet.nl/project/Garage-AdminUI/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Garage Administration UI', NGI0 Commons Fund (EU NGI program), from 2024-08"
+}

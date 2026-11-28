@@ -1,0 +1,16 @@
+{
+  "project": "OpenVPN",
+  "tag": "state-funded",
+  "url": "https://www.opentech.fund/projects-we-support/supported-projects/openvpn/",
+  "fetched_from": "https://www.opentech.fund/projects-we-support/supported-projects/openvpn/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:43",
+  "sha256": "347f2ea1e2c6a3f8d4c056824c80b005e3fcd23e826bb63bb848226def003e93",
+  "bytes": 103834,
+  "wayback": "https://web.archive.org/web/20251030023333/https://www.opentech.fund/projects-we-support/supported-projects/openvpn/",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "OTF: OpenVPN Community Maintenance and Sustainability, USD 452,524 to date (2023)",
+  "page_omitted": "Contains contact information outside the excerpt."
+}

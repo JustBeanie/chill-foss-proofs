@@ -1,0 +1,16 @@
+{
+  "project": "Let's Encrypt",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/lets-encrypt",
+  "fetched_from": "https://www.sovereign.tech/tech/lets-encrypt",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:02",
+  "sha256": "f4cad0c5166c7f632f04f60a1333647ebf97c3dc7362f8a8a7cdb6751504f414",
+  "bytes": 97935,
+  "wayback": "https://web.archive.org/web/20261128040318/https://www.sovereign.tech/tech/lets-encrypt",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 402,800, 2025-2026"
+}

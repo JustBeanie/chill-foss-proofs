@@ -1,0 +1,16 @@
+{
+  "project": "Nextcloud",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/NextCloudSearch/",
+  "fetched_from": "https://nlnet.nl/project/NextCloudSearch/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:51",
+  "sha256": "0856bc154f2cc3e069d68c3a082e25f99121dae1245eedb8ecfe532f957a50ec",
+  "bytes": 18052,
+  "wayback": "https://web.archive.org/web/20261128035046/https://nlnet.nl/project/NextCloudSearch/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Nextcloud' (full-text search), NGI0 Discovery Fund (EU NGI program), 2019-10 to 2022-10"
+}

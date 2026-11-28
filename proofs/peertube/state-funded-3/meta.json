@@ -1,0 +1,16 @@
+{
+  "project": "PeerTube",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/PeerTube-mobile/",
+  "fetched_from": "https://nlnet.nl/project/PeerTube-mobile/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:47",
+  "sha256": "4d6f563642cfd22da074336e171d9540fd4394ddc9d4cf47d2b358484d1bd801",
+  "bytes": 16847,
+  "wayback": "https://web.archive.org/web/20261128044814/https://nlnet.nl/project/PeerTube-mobile/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Popularizing PeerTube', NGI0 Entrust Fund (EU NGI program), 2023-10 to 2025-07"
+}

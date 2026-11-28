@@ -1,0 +1,16 @@
+{
+  "project": "Librecast",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Librecast-OverlayMulticast/",
+  "fetched_from": "https://nlnet.nl/project/Librecast-OverlayMulticast/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:58",
+  "sha256": "064cea425b8190f33881896c5179eb4f43230870ee6056f612bf96e8cc235d11",
+  "bytes": 16855,
+  "wayback": "https://web.archive.org/web/20261128045853/https://nlnet.nl/project/Librecast-OverlayMulticast/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Librecast Overlay Multicast', NGI0 Core Fund, from 2024-04"
+}

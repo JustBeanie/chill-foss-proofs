@@ -1,0 +1,16 @@
+{
+  "project": "GNU Emacs",
+  "tag": "bans-ai",
+  "url": "https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md",
+  "fetched_from": "https://raw.githubusercontent.com/emacs-mirror/emacs/master/AGENTS.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:56",
+  "sha256": "8f42a69a689ba1c4138471815ebcb995820698bec2d025e90f09464fef18b7b5",
+  "bytes": 409,
+  "wayback": "https://web.archive.org/web/20260913153451/https://github.com/emacs-mirror/emacs/blob/master/AGENTS.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "The repo's AGENTS.md (added 2026-08-04) states there is a policy prohibiting LLM-generated contributions and tells agents not to generate code"
+}

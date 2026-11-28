@@ -1,0 +1,16 @@
+{
+  "project": "Stalwart",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Stalwart-Collaboration/",
+  "fetched_from": "https://nlnet.nl/project/Stalwart-Collaboration/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:52",
+  "sha256": "9845c87c69b80ac4b8c038cb719a8d6f76f727b6ca26a6fe7f524b6acaa20828",
+  "bytes": 17029,
+  "wayback": "https://web.archive.org/web/20261128045259/https://nlnet.nl/project/Stalwart-Collaboration/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Stalwart Collaboration Server', NGI0 Core Fund (EU NGI program), 2024-12 to 2026-05"
+}

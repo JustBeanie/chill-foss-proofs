@@ -1,0 +1,16 @@
+{
+  "project": "Meilisearch",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/MeiliSearch/",
+  "fetched_from": "https://nlnet.nl/project/MeiliSearch/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:39",
+  "sha256": "1755abe8115a62bced99319dbf8fe2e405f0a7bd8ea9b342010805526e24eacf",
+  "bytes": 17403,
+  "wayback": "https://web.archive.org/web/20261128044020/https://nlnet.nl/project/MeiliSearch/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'MeiliSearch', NGI0 Discovery Fund (EU NGI program), 2020-04 to 2022-10"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "GNOME",
+  "tag": "vague-ai-policy",
+  "url": "https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated",
+  "fetched_from": "https://gjs.guide/extensions/review-guidelines/review-guidelines.html",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:01",
+  "sha256": "05893c44cd40c61dd3f4a386b3c199b5cc633f561b199de6df7709d5db87d0ec",
+  "bytes": 112991,
+  "wayback": "https://web.archive.org/web/20261128040120/https://gjs.guide/extensions/review-guidelines/review-guidelines.html",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "Extension review: AI as a dev tool is allowed, but submissions with 'other indications of AI-generated output' are rejected, a criterion it doesn't define",
+  "page_omitted": "Page screenshot did not show the cited content."
+}

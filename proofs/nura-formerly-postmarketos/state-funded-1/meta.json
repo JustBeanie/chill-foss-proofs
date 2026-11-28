@@ -1,0 +1,16 @@
+{
+  "project": "Nura (formerly postmarketOS)",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/postmarketOS-daemons/",
+  "fetched_from": "https://nlnet.nl/project/postmarketOS-daemons/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:10",
+  "sha256": "6e668b7a48f69383d8024198b567932a888ae9da91a26e5f2f078bae1a3f4501",
+  "bytes": 15870,
+  "wayback": "https://web.archive.org/web/20261128071009/https://nlnet.nl/project/postmarketOS-daemons/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "EU-backed NGI Zero Core grant for postmarketOS development, 2024-04 to 2026-08"
+}

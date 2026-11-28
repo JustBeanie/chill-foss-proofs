@@ -1,0 +1,16 @@
+{
+  "project": "bluetui",
+  "tag": "bans-ai",
+  "url": "https://github.com/pythops/bluetui/blob/master/Readme.md",
+  "fetched_from": "https://raw.githubusercontent.com/pythops/bluetui/master/Readme.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:20",
+  "sha256": "c2952b2489f380e22d0e7856a43b59ec26e45657e4a768581af459ccea571286",
+  "bytes": 2669,
+  "wayback": "https://web.archive.org/web/20260217012018/https://github.com/pythops/bluetui/blob/master/Readme.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Contributing: strict no LLM"
+}

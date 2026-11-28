@@ -1,0 +1,16 @@
+{
+  "project": "Forgejo",
+  "tag": "bans-ai",
+  "url": "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md",
+  "fetched_from": "https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:00",
+  "sha256": "adbb3bb795b1c9d2e75fe1412434d4f707ea4f05fbead2bce5f2aad7e02e6378",
+  "bytes": 1463,
+  "wayback": "https://web.archive.org/web/20260726134541/https://codeberg.org/forgejo/forgejo/src/branch/forgejo/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "CONTRIBUTING.md: Forgejo does not accept any works (code, documentation, ...) that are partially or fully authored by coding agents or similar software based on\u2026"
+}

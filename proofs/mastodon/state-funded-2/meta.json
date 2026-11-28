@@ -1,0 +1,16 @@
+{
+  "project": "Mastodon",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Mastodon-for-institutions/",
+  "fetched_from": "https://nlnet.nl/project/Mastodon-for-institutions/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:35",
+  "sha256": "ec4cde2d88e5add4a8b1f6721569af66a1cced40ee9a8a59e70655cafd200de4",
+  "bytes": 16409,
+  "wayback": "https://web.archive.org/web/20261128043600/https://nlnet.nl/project/Mastodon-for-institutions/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Mastodon for institutions', NGI0 Commons Fund (EU NGI program), from 2025-06"
+}

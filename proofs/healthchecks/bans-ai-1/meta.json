@@ -1,0 +1,16 @@
+{
+  "project": "Healthchecks",
+  "tag": "bans-ai",
+  "url": "https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md",
+  "fetched_from": "https://raw.githubusercontent.com/healthchecks/healthchecks/master/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:01",
+  "sha256": "cc2db7f903d2cedcadfde1779f91f9d34b7516baea9efb83ccba5aee8da37dce",
+  "bytes": 3774,
+  "wayback": "https://web.archive.org/web/20261128050111/https://github.com/healthchecks/healthchecks/blob/master/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Contributing: content generated or touched up by AI tools is not accepted"
+}

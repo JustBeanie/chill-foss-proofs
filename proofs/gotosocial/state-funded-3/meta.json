@@ -1,0 +1,16 @@
+{
+  "project": "GoToSocial",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/GoToSocial-1.0",
+  "fetched_from": "https://nlnet.nl/project/GoToSocial-1.0",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:10",
+  "sha256": "18fd8232fbef14d48e07d881c63a93bcd34c45bd82d83264079be08a279cc6c4",
+  "bytes": 16992,
+  "wayback": "https://web.archive.org/web/20261128041014/https://nlnet.nl/project/GoToSocial-1.0/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NGI0 Commons Fund grant from 2025-10, with additional funding from the Swiss SERI"
+}

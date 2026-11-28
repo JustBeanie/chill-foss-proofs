@@ -1,0 +1,16 @@
+{
+  "project": "Snowdrop",
+  "tag": "bans-ai",
+  "url": "https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md",
+  "fetched_from": "https://raw.githubusercontent.com/ihateblueb/snowdrop/master/CONTRIBUTING.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:17",
+  "sha256": "4a6e9a5633cbeae5d9f5941261a9e4d8169ed3764a01b22cdb0636f0f7cfe413",
+  "bytes": 6749,
+  "wayback": "https://web.archive.org/web/20261128051806/https://github.com/ihateblueb/snowdrop/blob/master/CONTRIBUTING.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "CONTRIBUTING.md: In no way are AI generated pull requests, issues, or code welcome in this codebase. You will have your issue or pull"
+}

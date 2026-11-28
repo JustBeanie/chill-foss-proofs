@@ -1,0 +1,16 @@
+{
+  "project": "Mautic",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/Mautic-CampaignLibrary/",
+  "fetched_from": "https://nlnet.nl/project/Mautic-CampaignLibrary/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:37",
+  "sha256": "143f1bb4a212bc248f7d45f12ca3642f83a9dd0ca1f81cce38beb6464319c1d5",
+  "bytes": 16475,
+  "wayback": "https://web.archive.org/web/20261128043808/https://nlnet.nl/project/Mautic-CampaignLibrary/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'Mautic Portability Phase 2', NGI0 Commons Fund (EU NGI program), from 2025-10"
+}

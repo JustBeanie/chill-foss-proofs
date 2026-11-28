@@ -1,0 +1,17 @@
+{
+  "project": "OpenBao",
+  "tag": "bans-ai",
+  "url": "https://github.com/openbao/openbao/blob/main/AGENTS.md#generative-ai",
+  "fetched_from": "https://raw.githubusercontent.com/openbao/openbao/main/AGENTS.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 07:50",
+  "sha256": "2381b66ba01ecf222c9d8c396272a3ce5bd7800db671e2208bff223ea8b17959",
+  "bytes": 3045,
+  "wayback": "https://web.archive.org/web/20260723140823/https://github.com/openbao/openbao/blob/main/AGENTS.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "OpenBao rejects generated contributions and allows conversational uses such as asking questions or discussing code",
+  "redacted": null
+}

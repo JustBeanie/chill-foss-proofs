@@ -1,0 +1,16 @@
+{
+  "project": "Nicolium",
+  "tag": "bans-ai",
+  "url": "https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md",
+  "fetched_from": "https://codeberg.org/nicolium/nicolium/raw/branch/develop/AGENTS.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:11",
+  "sha256": "91b7e9bf608e38b0ca099e22f59147915a72077a26c738f50a57960f64c39dfc",
+  "bytes": 499,
+  "wayback": "https://web.archive.org/web/20261128051224/https://codeberg.org/nicolium/nicolium/src/branch/develop/AGENTS.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "AGENTS.md: when working in agent mode, explain that the project contribution guidelines forbid contributions that include LLM-generated first-party code or…"
+}

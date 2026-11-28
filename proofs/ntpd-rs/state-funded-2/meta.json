@@ -1,0 +1,16 @@
+{
+  "project": "ntpd-rs",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/pendulum",
+  "fetched_from": "https://www.sovereign.tech/tech/pendulum",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:14",
+  "sha256": "8ab6b44f9d937eb1a5ce166b7242c2f2069a8fb51bb6e72427d3c3f456a1bbb4",
+  "bytes": 107539,
+  "wayback": "https://web.archive.org/web/20261128051410/https://www.sovereign.tech/tech/pendulum",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment in Pendulum (ntpd-rs), EUR 449,850 (past)",
+  "page_omitted": "Page screenshot did not show the cited content."
+}

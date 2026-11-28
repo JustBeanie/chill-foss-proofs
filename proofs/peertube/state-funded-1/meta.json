@@ -1,0 +1,16 @@
+{
+  "project": "PeerTube",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/PeerTube/",
+  "fetched_from": "https://nlnet.nl/project/PeerTube/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:45",
+  "sha256": "d6fb79374609105a08024d43bcba4f444e1b0cf06f5834b55c524f3e321c88eb",
+  "bytes": 20972,
+  "wayback": "https://web.archive.org/web/20261128044548/https://nlnet.nl/project/PeerTube/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'PeerTube', NGI0 Discovery Fund (EU NGI program), 2021-02 to 2022-10"
+}

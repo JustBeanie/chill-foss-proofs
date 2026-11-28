@@ -1,0 +1,16 @@
+{
+  "project": "uutils coreutils",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/coreutils",
+  "fetched_from": "https://www.sovereign.tech/tech/coreutils",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:21",
+  "sha256": "6e5c66ee3523c9a5ad5d4d696bf7b1c4ce30a9da1c6663c9488ac0bd57443ff7",
+  "bytes": 107010,
+  "wayback": "https://web.archive.org/web/20261128052147/https://www.sovereign.tech/tech/coreutils",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment in uutils coreutils, EUR 99,060 (2023)"
+}

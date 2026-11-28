@@ -1,0 +1,16 @@
+{
+  "project": "systemd",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/systemd-2025",
+  "fetched_from": "https://www.sovereign.tech/tech/systemd-2025",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:58",
+  "sha256": "ec3741e916de75460ececb8c384012ad563b5939cc433b52a0bd054406c55ac2",
+  "bytes": 97974,
+  "wayback": "https://web.archive.org/web/20261128035906/https://www.sovereign.tech/tech/systemd-2025",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 399,840, 2025-2026"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "impala",
+  "tag": "bans-ai",
+  "url": "https://github.com/pythops/impala/blob/main/Readme.md",
+  "fetched_from": "https://raw.githubusercontent.com/pythops/impala/main/Readme.md",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:20",
+  "sha256": "4bf9ade60858d77e8a1cdb7c87ac02c58554e66d0dfe95da28be6f20de2cee5e",
+  "bytes": 2752,
+  "wayback": "https://web.archive.org/web/20261128042058/https://github.com/pythops/impala/blob/main/Readme.md",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Contributing: strict no LLM"
+}

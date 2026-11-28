@@ -1,0 +1,16 @@
+{
+  "project": "PipeWire",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/pipewire",
+  "fetched_from": "https://www.sovereign.tech/tech/pipewire",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:25",
+  "sha256": "3cba7753c1cce7b24f21ae8ea6c10f2352f95cb0f6e6c5bacdacb635a31e7784",
+  "bytes": 97926,
+  "wayback": "https://web.archive.org/web/20261128052537/https://www.sovereign.tech/tech/pipewire",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 155,000 (past)"
+}

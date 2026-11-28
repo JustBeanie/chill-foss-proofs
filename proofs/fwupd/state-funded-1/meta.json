@@ -1,0 +1,16 @@
+{
+  "project": "fwupd",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/fwdup-BSD/",
+  "fetched_from": "https://nlnet.nl/project/fwdup-BSD/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 05:09",
+  "sha256": "4cb6791de915ce43057d6b00339de830b404e76581e52e020268f281c268ec0f",
+  "bytes": 18484,
+  "wayback": "https://web.archive.org/web/20261128051009/https://nlnet.nl/project/fwdup-BSD/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'fwupd (BSD support)', NGI0 Discovery Fund (EU NGI program), 2020-10"
+}

@@ -1,0 +1,16 @@
+{
+  "project": "OpenSSH",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/openssh",
+  "fetched_from": "https://www.sovereign.tech/tech/openssh",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 03:57",
+  "sha256": "45ef64182a606639ee0e12fcc30abf65a072bd279ec7939c6111c91fca59b75c",
+  "bytes": 100350,
+  "wayback": "https://web.archive.org/web/20261128035812/https://www.sovereign.tech/tech/openssh",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment, EUR 200,000, 2022-2023"
+}

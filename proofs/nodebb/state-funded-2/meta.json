@@ -1,0 +1,16 @@
+{
+  "project": "NodeBB",
+  "tag": "state-funded",
+  "url": "https://nlnet.nl/project/NodeBB-collections/",
+  "fetched_from": "https://nlnet.nl/project/NodeBB-collections/",
+  "http_status": 200,
+  "fetched_utc": "2026-11-28 04:42",
+  "sha256": "3f9041ee947f31e7a1ec01171a732140b281bdb32baca1be6e8c0d5a3da3719a",
+  "bytes": 16785,
+  "wayback": "https://web.archive.org/web/20261128044228/https://nlnet.nl/project/NodeBB-collections/",
+  "screenshots": [
+    "page.png",
+    "card.png"
+  ],
+  "note": "NLnet grant 'NodeBB context discovery', NGI0 Commons Fund (EU NGI program), from 2025-06"
+}
