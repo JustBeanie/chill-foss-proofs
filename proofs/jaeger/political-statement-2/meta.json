@@ -1,0 +1,16 @@
+{
+  "project": "Jaeger",
+  "tag": "political-statement",
+  "url": "https://github.com/jaegertracing/jaeger/blob/main/README.md",
+  "fetched_from": "https://raw.githubusercontent.com/jaegertracing/jaeger/main/README.md",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "7ecb0b817e4c8f753a4b159a09527919cefbe5aee59089ebd767a2b212ef34c3",
+  "bytes": 13696,
+  "wayback": "https://web.archive.org/web/20261218165318/https://github.com/jaegertracing/jaeger/blob/main/README.md",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "README banner: 'Stand With Ukraine'",
+  "redacted": null
+}

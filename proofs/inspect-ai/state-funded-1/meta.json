@@ -1,0 +1,16 @@
+{
+  "project": "Inspect AI",
+  "tag": "state-funded",
+  "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+  "fetched_from": "https://github.com/UKGovernmentBEIS/inspect_ai",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "ddd22afacc552a6a0c152ac8123bdf6bf822ac3edd6fa98f07a854424317ec69",
+  "bytes": 283458,
+  "wayback": "https://web.archive.org/web/20261119052809/https://github.com/UKGovernmentBEIS/inspect_ai",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "README: created by the UK AI Security Institute",
+  "redacted": null
+}

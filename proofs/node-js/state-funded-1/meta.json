@@ -1,0 +1,16 @@
+{
+  "project": "Node.js",
+  "tag": "state-funded",
+  "url": "https://www.sovereign.tech/tech/openjs",
+  "fetched_from": "https://www.sovereign.tech/tech/openjs",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "13af263301631c26d5cf161f0b447a23f58717a529182abad415d1899feef78c",
+  "bytes": 106283,
+  "wayback": "https://web.archive.org/web/20261029000904/https://www.sovereign.tech/tech/openjs",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "Sovereign Tech Agency investment of \u20ac874,940 in the OpenJS Foundation (2023, 2024); names Node.js among the projects that benefit",
+  "redacted": null
+}

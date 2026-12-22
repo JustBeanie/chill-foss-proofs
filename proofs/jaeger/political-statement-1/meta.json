@@ -1,0 +1,16 @@
+{
+  "project": "Jaeger",
+  "tag": "political-statement",
+  "url": "https://www.jaegertracing.io/",
+  "fetched_from": "https://www.jaegertracing.io/",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "2275215c622495f52986f7dac7e612b03a9e7473a503a6681e313ce93657f26c",
+  "bytes": 29840,
+  "wayback": "https://web.archive.org/web/20261219040314/https://www.jaegertracing.io/",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "Homepage banner: 'We stand with our friends and colleagues in Ukraine'",
+  "redacted": null
+}
