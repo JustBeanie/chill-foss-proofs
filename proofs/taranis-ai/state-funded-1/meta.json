@@ -1,0 +1,16 @@
+{
+  "project": "Taranis AI",
+  "tag": "state-funded",
+  "url": "https://github.com/taranis-ai/taranis-ai/blob/master/README.md",
+  "fetched_from": "https://raw.githubusercontent.com/taranis-ai/taranis-ai/master/README.md",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "f831df49eba5cdfb0b0471fe68bc9dc2460993309e018d67275682fce5175862",
+  "bytes": 5912,
+  "wayback": "https://web.archive.org/web/20250405052006/https://github.com/taranis-ai/taranis-ai/blob/master/README.md",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "README, EU Funding section: co-financed by the Connecting Europe Facility of the European Union",
+  "redacted": null
+}

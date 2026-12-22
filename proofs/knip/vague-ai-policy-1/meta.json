@@ -1,0 +1,16 @@
+{
+  "project": "Knip",
+  "tag": "vague-ai-policy",
+  "url": "https://github.com/webpro-nl/knip/blob/main/AI_POLICY.md",
+  "fetched_from": "https://raw.githubusercontent.com/webpro-nl/knip/main/AI_POLICY.md",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "bb6f7dcc722272af2bb1a97ad79e0c23273275e1258838572cb20c430afd517d",
+  "bytes": 1140,
+  "wayback": "https://web.archive.org/web/20261025152300/https://github.com/webpro-nl/knip/blob/main/AI_POLICY.md",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "'Generated pull requests and slop may be closed without explanation'; the policy does not define 'slop'",
+  "redacted": null
+}

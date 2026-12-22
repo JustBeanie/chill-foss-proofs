@@ -1,0 +1,16 @@
+{
+  "project": "KubeVirt",
+  "tag": "vague-ai-policy",
+  "url": "https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md",
+  "fetched_from": "https://raw.githubusercontent.com/kubevirt/community/main/ai-contribution-policy.md",
+  "http_status": 200,
+  "fetched_utc": "2026-12-22 22:43",
+  "sha256": "fc724c2cc30fec547c1d5fc47f49ee2738b9e767de9e01c1e86d482ffdf23949",
+  "bytes": 8022,
+  "wayback": "https://web.archive.org/web/20261203023848/https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md",
+  "screenshots": [
+    "card.png"
+  ],
+  "note": "'Low-effort submissions that appear to be unreviewed AI output may be rejected'; the policy defines neither 'low-effort' nor how it is judged",
+  "redacted": null
+}
